@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Flipkart Seller UI Modifier",
+    "version": "1.0",
+    "description": "Move Flipkart help widget and allow reset",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://seller.flipkart.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://seller.flipkart.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
